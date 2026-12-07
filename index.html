@@ -41,7 +41,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--body);font-family:var(--body-font);font-size:18px;line-height:32px;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--body-font);font-size:14px;line-height:24px;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 p{margin:0}
@@ -50,9 +50,9 @@ p{margin:0}
 /* Header */
 .header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);filter:drop-shadow(0 2px 4px rgba(0,0,0,.16))}
 .header .bar{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:24px;height:72px}
-.brand{font-family:var(--title-font);font-size:20px;line-height:24px;color:var(--name);text-decoration:none;letter-spacing:0}
+.brand{font-family:var(--title-font);font-size:16px;line-height:16px;color:var(--name);text-decoration:none;letter-spacing:0}
 .tabs{display:flex;gap:40px;align-items:center}
-.tabs a{font-size:16px;line-height:24px;letter-spacing:.04em;color:var(--body);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
+.tabs a{font-size:14px;line-height:16px;letter-spacing:.04em;color:var(--body);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
 .tabs a:hover,.tabs a:focus-visible,.tabs a[aria-current="page"]{text-decoration-color:currentColor}
 .menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--body)}
 
@@ -61,14 +61,14 @@ p{margin:0}
 .page.active{display:block}
 
 /* Shared type */
-.title{font-family:var(--title-font);font-size:32px;line-height:40px;color:var(--title);letter-spacing:0;font-weight:400}
-.subtitle{font-size:24px;line-height:32px;letter-spacing:.04em;font-weight:400;color:#000}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--btn);color:var(--btn-text);font-weight:700;font-size:16px;line-height:24px;letter-spacing:.04em;text-decoration:none;border-radius:8px;padding:16px 24px;transition:background-color .2s}
+.title{font-family:var(--title-font);font-size:24px;line-height:32px;color:var(--title);letter-spacing:0;font-weight:400}
+.subtitle{font-size:20px;line-height:24px;letter-spacing:.04em;font-weight:400;color:#000}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--btn);color:var(--btn-text);font-weight:700;font-size:12px;line-height:16px;letter-spacing:.04em;text-decoration:none;border-radius:8px;padding:16px 24px;transition:background-color .2s}
 .btn:hover,.btn:focus-visible{background:var(--btn-hover)}
-.tag{background:var(--btn);color:var(--btn-text);font-weight:700;font-size:16px;line-height:24px;letter-spacing:.04em;border-radius:8px;padding:8px 16px;white-space:nowrap;transition:background-color .2s}
+.tag{background:var(--btn);color:var(--btn-text);font-weight:700;font-size:12px;line-height:16px;letter-spacing:.04em;border-radius:8px;padding:8px 16px;white-space:nowrap;transition:background-color .2s}
 
 /* Home hero */
-.hero{position:relative;min-height:1024px;background:#b7dea7;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero{position:relative;min-height:672px;background:#b7dea7;display:flex;align-items:flex-start;padding-top:160px;justify-content:center;overflow:hidden}
 .mesh-anim{position:absolute;inset:0;container-type:size;overflow:hidden;pointer-events:none}
 .mesh-anim::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(218,236,214,0) 78%,rgba(218,236,214,.85) 91%,var(--bg) 100%)}
 .blob{position:absolute;left:0;top:0;width:var(--s);aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgb(var(--c)),rgba(var(--c),.8) 35%,rgba(var(--c),.35) 65%,rgba(var(--c),0));will-change:transform;animation:var(--k) 10s ease-in-out infinite;transform:var(--t0)}
@@ -85,11 +85,11 @@ p{margin:0}
 @keyframes drift-e{0%,100%{transform:translate(calc(96.5cqw - 50%),calc(11.9cqh - 50%))}33%{transform:translate(calc(75.7cqw - 50%),calc(0.2cqh - 50%))}66%{transform:translate(calc(92.8cqw - 50%),calc(21.5cqh - 50%))}}
 .blob-f{--c:172,222,170;--s:40cqmax;--k:drift-f;--t0:translate(calc(6.5cqw - 50%),calc(84.3cqh - 50%))}
 @keyframes drift-f{0%,100%{transform:translate(calc(6.5cqw - 50%),calc(84.3cqh - 50%))}33%{transform:translate(calc(11.9cqw - 50%),calc(78.3cqh - 50%))}66%{transform:translate(calc(35.9cqw - 50%),calc(87.3cqh - 50%))}}
-.hero-info{position:relative;max-width:808px;padding:0 16px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:40px}
-.hero-info .name{font-family:var(--title-font);font-size:32px;line-height:40px;color:var(--title);text-decoration:underline;text-decoration-thickness:6%;text-underline-offset:4px;margin-top:16px;letter-spacing:0}
+.hero-info{position:relative;max-width:808px;padding:0 16px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px}
+.hero-info .name{font-family:var(--title-font);font-size:24px;line-height:32px;color:var(--title);text-decoration:underline;text-decoration-thickness:6%;text-underline-offset:4px;margin-top:16px;letter-spacing:0}
 
 /* Project cards */
-.work{padding:80px 0;display:flex;flex-direction:column;gap:40px;scroll-margin-top:72px}
+.work{padding:80px 0;display:flex;flex-direction:column;gap:32px;scroll-margin-top:72px}
 .card{display:flex;align-items:stretch;background:var(--card);border-radius:16px;text-decoration:none;color:inherit;transition:transform .25s ease, box-shadow .25s ease}
 .card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px -8px rgba(68,101,54,.28)}
 @media (prefers-reduced-motion: reduce){.card{transition:box-shadow .25s ease}.card:hover,.card:focus-visible{transform:none}}
@@ -97,41 +97,43 @@ p{margin:0}
 .card:hover .tag,.card:hover .view,.card:focus-visible .tag,.card:focus-visible .view{background:var(--btn-hover)}
 .card:hover .left,.card:focus-visible .left{opacity:.8}
 .card:hover .info p,.card:focus-visible .info p{color:var(--footer-cw)}
-.card .left{padding:40px;flex:0 0 auto}
-.card .left img{width:472px;height:352px;object-fit:cover}
-.card .right{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;gap:32px}
-.card .info{display:flex;flex-direction:column;gap:24px;padding-right:40px;width:100%}
+.card .left{padding:32px;flex:0 0 auto}
+.card .left img{width:376px;height:280px;object-fit:cover}
+.card .right{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;gap:24px}
+.card .info{display:flex;flex-direction:column;gap:16px;padding-right:40px;width:100%}
 .card .tags{display:flex;flex-wrap:wrap;gap:16px}
-.card .view{background:var(--btn);color:var(--btn-text);font-weight:700;font-size:18px;line-height:18px;letter-spacing:.04em;padding:24px;border-radius:16px 0 16px 0;transition:background-color .2s}
+.card .view{background:var(--btn);color:var(--btn-text);font-weight:700;font-size:16px;line-height:16px;letter-spacing:.04em;padding:24px;border-radius:16px 0 16px 0;transition:background-color .2s}
 
 /* Footer */
 .footer{background:var(--card)}
 .footer .inner{max-width:var(--maxw);margin:0 auto;padding:64px var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:40px}
 .footer .left{display:flex;flex-direction:column;gap:72px;max-width:502px}
-.footer .stmt{font-weight:700;font-size:16px;line-height:24px;margin-top:24px}
-.footer .copy{font-size:16px;line-height:24px;color:var(--footer-cw)}
-.footer .cols{display:flex;gap:40px;font-size:16px;line-height:24px}
+.footer .stmt{font-weight:700;font-size:14px;line-height:16px;margin-top:24px}
+.footer .copy{font-size:14px;line-height:16px;color:var(--footer-cw)}
+.footer .cols{display:flex;gap:40px;font-size:14px;line-height:16px}
 .footer .col{display:flex;flex-direction:column;gap:16px;min-width:97px}
-.footer .col h4{margin:0 0 8px;font-size:16px;line-height:24px;font-weight:700;letter-spacing:.04em}
+.footer .col h4{margin:0 0 8px;font-size:14px;line-height:16px;font-weight:700;letter-spacing:.04em}
 .footer .col a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
 .footer .col a:hover,.footer .col a:focus-visible{text-decoration-color:currentColor}
 .footer .col.contact a{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
-.footer .addr{font-size:14px;color:var(--footer-cw);user-select:all;margin-top:-8px}
-.connect-addr{font-size:18px;color:var(--title);margin-top:-56px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.footer .addr{font-size:12px;color:var(--footer-cw);user-select:all;margin-top:-8px}
+.connect-addr{font-size:14px;color:var(--title);margin-top:-56px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
 .connect-addr:hover{color:var(--btn-hover)}
 
 /* Case study pages */
-.cs-hero{background:linear-gradient(to bottom,var(--hero) 89.9%,var(--bg));padding:64px 16px;display:flex;justify-content:center;overflow:hidden}
+.cs-hero{background:linear-gradient(to bottom,var(--hero) 89.9%,var(--bg));min-height:672px;padding:24px 16px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .phones{position:relative;width:100%;max-width:1072px;aspect-ratio:1072/774}
 .phones img{position:absolute;width:30.6%;aspect-ratio:328/679;object-fit:cover;box-shadow:4px 4px 4px rgba(22,33,18,.25);border-radius:12px}
 .phones .p-top{left:34.7%;top:0;z-index:2}
 .phones .p-l{left:0;bottom:0}
 .phones .p-r{right:0;bottom:0}
-.feline-hero{width:100%;max-width:1081px}
-.reel-hero{width:100%;max-width:1080px}
-.cs-body{padding:80px 0;display:flex;flex-direction:column;gap:40px}
+.feline-hero{width:100%;max-width:836px}
+.reel-hero{width:100%;max-width:669px}
+.sq-hero{width:100%;max-width:668px}
+.cs-body{padding:80px 0;display:flex;flex-direction:column;gap:32px}
+.cs-body > .subtitle + *{margin-top:-16px}
 .details{background:var(--card);border-radius:8px;padding:40px 112px;display:flex;justify-content:space-between;gap:24px;text-align:center}
-.details b{display:block;font-size:24px;line-height:32px;margin-bottom:8px}
+.details b{display:block;font-size:20px;line-height:24px;letter-spacing:.04em;margin-bottom:8px}
 .cs-body > p{color:#000}
 .cs-body b{font-weight:700}
 .spacer{height:32px}
@@ -139,10 +141,17 @@ p{margin:0}
 .sol img{width:256px;aspect-ratio:256/555;object-fit:cover;border-radius:16px;flex:0 0 auto}
 .sol p{flex:1 1 220px;color:var(--title);font-weight:700}
 .sol.end{justify-content:flex-end}
+.sgrid{display:flex;flex-wrap:wrap;gap:24px;width:100%}
+.scard{background:var(--card);border-radius:16px;padding:32px 40px;display:flex;flex-direction:column;gap:32px;min-width:0}
+.scard.n2{flex:480 1 400px}
+.scard.n3{flex:696 1 560px}
+.scard .shots{display:flex;gap:32px}
+.scard .shots img{flex:1 1 0;min-width:0;max-width:184px;aspect-ratio:184/399;object-fit:cover;border-radius:8px}
+.scard p{color:var(--title);font-weight:700}
 .panel{background:var(--card);border-radius:8px;padding:40px;display:flex;flex-direction:column;align-items:center;gap:24px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;width:100%}
 .two > div{display:flex;flex-direction:column;gap:24px}
-.two h5{margin:0;font-size:18px;line-height:32px;font-weight:700;text-align:center;color:#000}
+.two h5{margin:0;font-size:14px;line-height:24px;font-weight:700;text-align:center;color:#000}
 .mb{border:1px solid #282828;border-radius:4px;width:100%;aspect-ratio:536/301.5;object-fit:cover;object-position:top}
 .two > .pal,.pal{display:grid;flex-direction:unset;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
 .sw{height:108px;border-radius:8px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-size:16px;line-height:1.5;letter-spacing:.04em;font-weight:700}
@@ -151,7 +160,7 @@ p{margin:0}
 .sw.bd{border:1px solid #343340}
 .type{display:grid;grid-template-columns:1fr 1fr;gap:40px;width:100%}
 .type > div{background:#fcfcff;border:1px solid #343340;border-radius:16px;padding:24px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
-.type small{display:block;font-size:18px;line-height:32px;color:var(--muted)}
+.type small{display:block;font-size:14px;line-height:24px;color:var(--muted)}
 .landing{display:grid;grid-template-columns:1fr 1fr;gap:40px;width:100%;align-items:start}
 .posts{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;width:100%;padding-right:144px}
 .posts .grp{display:flex;gap:32px;flex-wrap:wrap}
@@ -162,22 +171,22 @@ p{margin:0}
 .intro{display:flex;gap:80px;align-items:center;padding:8px;width:100%}
 .intro img{width:270px;aspect-ratio:270/406;object-fit:cover;border-radius:16px;flex:0 0 auto}
 .intro .txt{display:flex;flex-direction:column;gap:40px;color:var(--title)}
-.intro .txt p + p{margin-top:32px}
+.intro .txt p + p{margin-top:24px}
 .hobbies{width:100%;display:flex;flex-direction:column;align-items:center;gap:40px}
 .hobbies .row{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;width:100%}
 .hobbies figure{margin:0;display:flex;flex-direction:column;gap:40px}
 .hobbies figure img{width:100%;height:240px;object-fit:cover;border-radius:16px}
-.hobbies figcaption{font-size:24px;line-height:32px;color:var(--title);text-align:center}
+.hobbies figcaption{font-size:20px;line-height:24px;color:var(--title);text-align:center}
 .gallery{width:100%;max-width:1260px;display:flex;flex-direction:column;gap:36px}
 .gallery .r{display:flex;gap:36px}
 .gallery img{height:auto;object-fit:cover;min-width:0}
-.connect{font-weight:800;font-size:64px;line-height:1.5;letter-spacing:.04em;color:var(--title);text-decoration:none;text-align:center}
+.connect{font-weight:800;font-size:60px;line-height:1.5;letter-spacing:.04em;color:var(--title);text-decoration:none;text-align:center}
 .connect:hover{opacity:.85}
 
 /* Responsive */
 .panel-label{font-weight:700;color:var(--title);text-align:center}
-.cj-hero{width:100%;max-width:1112px;aspect-ratio:1112/824;object-fit:contain}
-.cs-body .copy p + p{margin-top:32px}
+.cj-hero{width:100%;max-width:794px;aspect-ratio:1112/824;object-fit:contain}
+.cs-body .copy p + p{margin-top:24px}
 .cs-body .copy p.tight + p{margin-top:0}
 .cs-body ul{margin:0;padding-left:27px}
 .cs-body .copy{color:#000}
@@ -202,14 +211,14 @@ p{margin:0}
 }
 @media (max-width:1200px){
   :root{--gutter:48px}
-  .card .left img{width:360px;height:268px}
+  .card .left img{width:300px;height:224px}
   .details{padding:32px 48px}
   .posts{padding-right:0}
 }
 @media (max-width:900px){
   .card{flex-direction:column}
   .card .left{padding:24px 24px 0}
-  .card .left img{width:100%;height:auto;aspect-ratio:472/352}
+  .card .left img{width:100%;height:auto;aspect-ratio:376/280}
   .card .info{padding:24px 24px 0}
   .two,.type,.landing{grid-template-columns:1fr}
   .intro{flex-direction:column;gap:40px}
@@ -223,23 +232,25 @@ p{margin:0}
 }
 @media (max-width:640px){
   :root{--gutter:16px}
-  body{font-size:16px;line-height:28px}
+  body{font-size:14px;line-height:24px}
   .tabs{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--card);padding:8px 16px 16px}
   .tabs.open{display:flex}
   .tabs a{padding:12px 0;width:100%}
   .menu-btn{display:block}
   .header .bar{padding:16px}
-  .hero{min-height:88vh}
+  .hero{min-height:560px;padding-top:120px}
   .hero-info{gap:28px}
-  .title{font-size:28px;line-height:36px}
+  .title{font-size:22px;line-height:30px}
   .details{flex-direction:column;padding:24px}
   .sol{padding:20px;gap:16px}
   .sol img{width:calc(50% - 8px)}
   .sol p{flex-basis:100%}
+  .scard{padding:20px;gap:20px}
+  .scard .shots{gap:12px}
   .panel{padding:20px}
   .posts img{width:calc(50% - 16px)}
   .posts .grp{width:100%}
-  .cs-hero{padding:32px 16px}
+  .cs-hero{min-height:0;padding:32px 16px}
   .cs-body,.work,.about{padding:48px 0}
   .connect{font-size:36px}
 }
@@ -310,6 +321,17 @@ p{margin:0}
           <span class="view">View</span>
         </div>
       </a>
+      <a class="card" href="#sidequest">
+        <div class="left"><img src="img/card-sidequest.jpg" alt="SideQuest app screens on three phones"></div>
+        <div class="right">
+          <div class="info">
+            <h2 class="title" style="margin:0">SideQuest</h2>
+            <div class="tags"><span class="tag">Hi-Fi Prototype</span><span class="tag">Agile (Scrum)</span><span class="tag">Lean UX</span></div>
+            <p>Developing a user-centered design solution for SideQuest, an Atlanta Exploration app.</p>
+          </div>
+          <span class="view">View</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
@@ -336,27 +358,23 @@ p{margin:0}
       <h2 class="subtitle" style="margin:0">Problem</h2>
       <p>The current state of <b>movie review platforms</b> has focused primarily on ranking, rating, and leaving comments about media <b>without emphasis on live interaction</b> between people with similar media interests. What existing products/services fail to address is the <b>need for connection</b> through community engagement.</p>
       <h2 class="subtitle" style="margin:0">Solutions</h2>
-      <div class="sol">
-        <img src="img/reel-explore1.jpg" alt="REEL social feed">
-        <img src="img/reel-explore2.jpg" alt="REEL social feed, reviews">
-        <p>The foundation: a social feed for discovering and sharing movie and TV ratings and reviews.</p>
-      </div>
-      <div class="sol">
-        <img src="img/reel-explore3.jpg" alt="REEL explore categories">
-        <p>A section for users to discover media more easily through organized categories.<br><br>Media pages with clean UI and recommendations.</p>
-        <img src="img/reel-superman1.jpg" alt="REEL media page">
-        <img src="img/reel-superman2.jpg" alt="REEL media page, details">
-      </div>
-      <div class="sol">
-        <img src="img/reel-bookmarks.jpg" alt="REEL bookmarks">
-        <img src="img/reel-list.jpg" alt="REEL custom list">
-        <p>Users have the ability to organize and revisit media using bookmarks and custom lists.</p>
-        <img src="img/reel-ayo.jpg" alt="REEL list detail">
-      </div>
-      <div class="sol end">
-        <p>Direct messages and review replies enable users to connect and discuss shared interests in real time.</p>
-        <img src="img/reel-dm.jpg" alt="REEL direct messages">
-        <img src="img/reel-reply.jpg" alt="REEL review replies">
+      <div class="sgrid">
+        <div class="scard n2">
+          <div class="shots"><img src="img/reel-explore1.jpg" alt="REEL social feed"><img src="img/reel-explore2.jpg" alt="REEL social feed, reviews"></div>
+          <p>The foundation: a social feed for discovering and sharing movie and TV ratings and reviews.</p>
+        </div>
+        <div class="scard n3">
+          <div class="shots"><img src="img/reel-explore3.jpg" alt="REEL explore categories"><img src="img/reel-superman1.jpg" alt="REEL media page"><img src="img/reel-superman2.jpg" alt="REEL media page, details"></div>
+          <p>A section for users to discover media more easily through organized categories. Media pages with clean UI and recommendations.</p>
+        </div>
+        <div class="scard n3">
+          <div class="shots"><img src="img/reel-bookmarks.jpg" alt="REEL bookmarks"><img src="img/reel-list.jpg" alt="REEL custom lists"><img src="img/reel-ayo.jpg" alt="REEL list detail"></div>
+          <p>Users have the ability to organize and revisit media using bookmarks and custom lists.</p>
+        </div>
+        <div class="scard n2">
+          <div class="shots"><img src="img/reel-dm.jpg" alt="REEL direct messages"><img src="img/reel-reply.jpg" alt="REEL review replies"></div>
+          <p>Direct messages and review replies enable users to connect and discuss shared interests in real time.</p>
+        </div>
       </div>
       <h2 class="subtitle" style="margin:0">Lessons Learned</h2>
       <p>This project allowed me to reflect on my visual design consistency in practice. I learned that applying appropriate spacing, margins, and design patterns across the product is what takes something from a flat draft to a true prototype. I also learned the importance of usability testing and how user feedback can reveal issues that may not be obvious during the design process. As team lead, I developed stronger task delegation and collaboration skills. Effective communication and my consistent efforts towards team bonding contributed to a more productive workflow.</p>
@@ -372,7 +390,7 @@ p{margin:0}
   <div class="wrap">
     <div class="cs-body">
       <h1 class="title" style="margin:0">Feline / Whisker Wardrobe</h1>
-      <p style="font-weight:700;font-size:24px;line-height:32px">Branding and Visual Design for Two Cat‑Focused Companies</p>
+      <p style="font-weight:700;font-size:20px;line-height:24px">Branding and Visual Design for Two Cat‑Focused Companies</p>
       <div class="details">
         <div><b>Role:</b>Solo Project</div>
         <div><b>Timeline:</b>1 week</div>
@@ -529,6 +547,51 @@ p{margin:0}
   </div>
 </section>
 
+<!-- SIDEQUEST -->
+<section class="page" id="page-sidequest">
+  <div class="cs-hero">
+    <img class="sq-hero" src="img/sq-hero.webp" alt="SideQuest explore, event and stamp card screens on three phones">
+  </div>
+  <div class="wrap">
+    <div class="cs-body">
+      <h1 class="title" style="margin:0">SideQuest</h1>
+      <div class="details">
+        <div><b>Role:</b>Team Member</div>
+        <div><b>Timeline:</b>8 weeks, October - December 2026</div>
+        <div><b>Tools:</b>Figma, Figjam</div>
+      </div>
+      <h2 class="subtitle" style="margin:0">Introduction</h2>
+      <div class="copy">
+        <p><b>Exploring Atlanta and finding places that suit your tastes doesn’t have to be complicated.</b> SideQuest is a mobile prototype designed to allow users to discover locations and events in Atlanta more easily, through intentional design and more integrated features. Working with a team of four others using Agile (Scrum) and Lean UX methodologies, we: created a Lean UX canvas, completed exercises in affinity mapping, created personas, MVPs, and Backlogs, conducted interviews, surveys, and usability testing, and held stand-up meetings, resulting in a full prototype.</p>
+        <p>My personal responsibilities as a team member consisted of facilitating interviews and usability testing; taking meeting notes; scheduling meeting times; and prototyping and maintaining file hygiene.</p>
+      </div>
+      <h2 class="subtitle" style="margin:0">Problem</h2>
+      <p>The current state of <b>travel and exploration apps</b> has focused primarily on popular/primary destination spots, offering generic recommendations instead of focusing on <b>refining searches</b> that the user is <b>specifically looking for.</b> What existing products/services fail to address is <b>helping users narrow down their options</b> to a spot that fits their interest and allowing users to make <b>detailed searches.</b></p>
+      <h2 class="subtitle" style="margin:0">Solutions</h2>
+      <div class="sgrid">
+        <div class="scard n3">
+          <div class="shots"><img src="img/sq-41.jpg" alt="SideQuest home feed"><img src="img/sq-42.jpg" alt="SideQuest search"><img src="img/sq-43.jpg" alt="SideQuest filters"></div>
+          <p>A feed for discovering new locations and events in ATL, with search and filters</p>
+        </div>
+        <div class="scard n2">
+          <div class="shots"><img src="img/sq-39.jpg" alt="SideQuest map"><img src="img/sq-40.jpg" alt="SideQuest map with nearby results"></div>
+          <p>An integrated map feature for users to see where locations are and how far they are from each other.</p>
+        </div>
+        <div class="scard n2">
+          <div class="shots"><img src="img/sq-38.jpg" alt="SideQuest stamp cards"><img src="img/sq-37.jpg" alt="SideQuest stamp card progress"></div>
+          <p>Digital stamp cards that allow users to observe their progress and feel rewarded for trying new places.</p>
+        </div>
+        <div class="scard n3">
+          <div class="shots"><img src="img/sq-44.jpg" alt="SideQuest location page"><img src="img/sq-45.jpg" alt="SideQuest location details"><img src="img/sq-46.jpg" alt="SideQuest review"></div>
+          <p>The foundation: a social feed for discovering and sharing movie and TV ratings and reviews.</p>
+        </div>
+      </div>
+      <h2 class="subtitle" style="margin:0">Lessons Learned</h2>
+      <p>This project taught me that <b>effective communication, collective effort, and shared understanding</b> are what drive the impact of true teamwork. When responsibilities became unevenly divided, I learned how to take <b>initiative</b>, manage <b>priorities</b>, and maintain project <b>quality</b> despite difficulties. Next time, I would put more emphasis on defining <b>clear roles and expectations</b> of our work and of the end product earlier on in the process.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section class="page" id="page-about">
   <div class="wrap">
@@ -616,7 +679,7 @@ p{margin:0}
 
 <script>
 (function(){
-  var pages={home:'home',work:'home',reel:'reel','civic-jam':'civic-jam',feline:'feline',about:'about'};
+  var pages={home:'home',work:'home',reel:'reel','civic-jam':'civic-jam',feline:'feline',sidequest:'sidequest',about:'about'};
   var tabs=document.getElementById('tabs'), btn=document.getElementById('menuBtn');
   function route(){
     var r=(location.hash||'').slice(1)||'home';
@@ -624,7 +687,7 @@ p{margin:0}
     document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('active',p.id==='page-'+key)});
     document.querySelectorAll('.tabs a[data-route]').forEach(function(a){
       var d=a.dataset.route;
-      var on=(d==='about'&&key==='about')||(d==='work'&&(key==='reel'||key==='civic-jam'||key==='feline'||r==='work'))||(d==='home'&&r==='home');
+      var on=(d==='about'&&key==='about')||(d==='work'&&(key==='reel'||key==='civic-jam'||key==='feline'||key==='sidequest'||r==='work'))||(d==='home'&&r==='home');
       if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
     });
     tabs.classList.remove('open');btn.setAttribute('aria-expanded','false');
